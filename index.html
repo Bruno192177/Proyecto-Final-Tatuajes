@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ink Studio - Tatuajes profesionales, reservas y cotizaciones.">
+    <meta name="author" content="Equipo del Proyecto Final para Aplicaciones Web">
+    <meta name="keywords" content="tatuajes, login, agendar, cotizar, diseños">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Ink Studio — Tatuajes & Citas</title>
+</head>
+<body>
+    <header id="menu">
+        <nav>
+            <div class="marca">
+                <img src="images/logo-ink.png" alt="Logo Ink Studio" class="logo" />
+                <h1>Ink Studio</h1>
+            </div>
+
+            <div class="nav-acciones">
+                <a href="#galeria" class="btn-primary">Galería</a>
+
+                <!-- Requiere login -->
+                <a href="#" class="btn-secondary require-login" id="nav-agendar">Agendar</a>
+
+                <!-- Cambia dinámicamente con JS -->
+                <a href="login.html" id="loginButton" class="btn-secondary">Login</a>
+            </div>
+        </nav>
+    </header>
+    <section id="inicio">
+        <div class="contenido-principal">
+            <div class="texto">
+                <h2>Arte en la piel</h2>
+                <h3>Diseños personalizados · Reservas · Cotizaciones</h3>
+                <p>En Ink Studio transformamos tus ideas en tatuajes únicos.</p>
+
+                <!-- Requiere login -->
+                <a href="#" id="agendar" class="btn-primary require-login">Agendar ahora</a>
+            </div>
+
+            <div class="imagen-inicio">
+                <img src="images/inicio-tattoo.jpg" alt="Fotografía de tatuaje" />
+            </div>
+        </div>
+    </section>
+    <section id="galeria" class="seccion">
+        <h2>Galería</h2>
+        <p>Algunos trabajos recientes. Haz click para ampliar.</p>
+
+        <div class="galeria-grid">
+            <img src="images/g1.jpg" alt="Tatuaje 1" class="galeria-item" />
+            <img src="images/g2.jpg" alt="Tatuaje 2" class="galeria-item" />
+            <img src="images/g3.jpg" alt="Tatuaje 3" class="galeria-item" />
+            <img src="images/g4.jpg" alt="Tatuaje 4" class="galeria-item" />
+            <img src="images/g5.jpg" alt="Tatuaje 5" class="galeria-item" />
+            <img src="images/g6.jpg" alt="Tatuaje 6" class="galeria-item" />
+        </div>
+    </section>
+    <section id="info" class="seccion">
+        <h2>¿Por qué elegir Ink Studio?</h2>
+
+        <div class="caracteristicas">
+            <div class="tarjeta">
+                <h3>Experiencia</h3>
+                <p>Artistas profesionales con años de trayectoria.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Higiene</h3>
+                <p>Protocolos estrictos y material estéril en cada sesión.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Diseño Personalizado</h3>
+                <p>Trabajamos contigo para diseñar tu tatuaje ideal.</p>
+            </div>
+        </div>
+    </section>
+    <section id="artistas" class="seccion artistas">
+        <h2>Conoce a Nuestros Artistas</h2>
+        <p>Profesionales listos para transformar tus ideas en arte permanente.</p>
+        <div class="artistas-grid">
+            <div class="artista-card">
+                <img src="images/artista1.jpg" alt="Artista Raven Solís">
+                <h3>Raven Solís</h3>
+                <p class="especialidad">Realismo en blanco y negro</p>
+                <p class="descripcion">Sombreados perfectos y detalles profundos.</p>
+            </div>
+
+            <div class="artista-card">
+                <img src="images/artista2.jpg" alt="Artista Kai Mendoza">
+                <h3>Kai Mendoza</h3>
+                <p class="especialidad">Neotradicional y color vibrante</p>
+                <p class="descripcion">Colores intensos, líneas fuertes y estilo artístico único.</p>
+            </div>
+
+            <div class="artista-card">
+                <img src="images/artista3.jpg" alt="Artista Luna Herrera">
+                <h3>Luna Herrera</h3>
+                <p class="especialidad">Fine Line & Minimalismo</p>
+                <p class="descripcion">Diseños delicados y elegantes con trazos muy finos.</p>
+            </div>
+
+            <div class="artista-card">
+                <img src="images/artista4.jpg" alt="Artista Dante Cruz">
+                <h3>Dante Cruz</h3>
+                <p class="especialidad">Blackwork & Estilo Oscuro</p>
+                <p class="descripcion">Piezas intensas con alto contraste y estética mística.</p>
+            </div>
+
+        </div>
+    </section>
+    <footer class="footer">
+        <p>© 2025 Ink Studio - Todos los derechos reservados</p>
+
+        <div class="social-icons">
+            <a href="#" target="_blank"><img src="icons/facebook.png" alt="Facebook"></a>
+            <a href="#" target="_blank"><img src="icons/instagram.png" alt="Instagram"></a>
+            <a href="#" target="_blank"><img src="icons/twitter.png" alt="Twitter"></a>
+        </div>
+    </footer>
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog">
+        <button id="cerrar-lightbox" class="close" aria-label="Cerrar imagen">&times;</button>
+        <img id="lightbox-img" alt="Imagen ampliada">
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>

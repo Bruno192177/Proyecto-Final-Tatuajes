@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Ink Studio</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="marca">
+                <img src="images/logo-ink.png" alt="Logo Ink Studio" class="logo">
+                <h1>Ink Studio</h1>
+            </div>
+            <div class="nav-acciones">
+                <a href="index.html" class="btn-secondary">Inicio</a>
+                <button id="logoutBtn" class="btn-secondary">Cerrar sesión</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <!-- Sección de bienvenida -->
+        <section class="bienvenida" id="bienvenida">
+            <h2 id="userGreeting">Bienvenido, Usuario</h2>
+            <p>Aquí puedes agendar tus citas, cotizar y revisar tus reservas.</p>
+        </section>
+
+        <!-- Sección de acciones principales -->
+        <section id="agendar" class="acciones">
+            <div class="card-accion">
+                <h3>Agendar Cita</h3>
+                <p>Elige la fecha, hora y artista para tu tatuaje.</p>
+                <button id="btnAgendar" class="btn-primary">Agendar</button>
+            </div>
+            <div class="card-accion">
+                <h3>Cotizar</h3>
+                <p>Solicita un presupuesto personalizado.</p>
+                <button id="btnCotizar" class="btn-primary">Cotizar</button>
+            </div>
+            <div class="card-accion">
+                <h3>Mis Citas</h3>
+                <p>Consulta las citas que ya tienes agendadas.</p>
+                <button id="btnMisCitas" class="btn-primary">Ver Citas</button>
+            </div>
+        </section>
+
+        <!-- Contenedor dinámico para formularios -->
+        <section id="accionesUsuario" class="acciones-usuario">
+            <!-- Aquí se mostrarán los formularios de agendar, cotizar o las citas -->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Ink Studio - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
